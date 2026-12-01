@@ -1,0 +1,16 @@
+role,required_skills,category
+Data Analyst,"python,sql,excel,pandas,power bi,data visualization,statistics,numpy",Data
+Machine Learning Engineer,"python,machine learning,scikit-learn,fastapi,docker,pandas,numpy,git",AI/ML
+AI Engineer,"python,deep learning,llm,rag,apis,pytorch,transformers,docker",AI/ML
+NLP Engineer,"python,nlp,transformers,hugging face,spacy,pytorch,text classification",AI/ML
+Computer Vision Engineer,"python,opencv,cnn,yolo,pytorch,tensorflow,image processing",AI/ML
+Data Scientist,"python,statistics,machine learning,pandas,numpy,scikit-learn,sql,data visualization",Data
+Backend Developer,"python,django,flask,rest api,sql,docker,git,postgresql",Software
+Frontend Developer,"javascript,react,html,css,typescript,git,rest api",Software
+Full Stack Developer,"javascript,react,node.js,python,sql,rest api,git,docker",Software
+DevOps Engineer,"docker,kubernetes,ci/cd,aws,linux,git,terraform,jenkins",Infrastructure
+Cloud Engineer,"aws,azure,gcp,docker,kubernetes,terraform,linux,networking",Infrastructure
+Database Administrator,"sql,postgresql,mysql,mongodb,database design,backup and recovery",Data
+Business Analyst,"excel,sql,power bi,tableau,data analysis,requirements gathering",Data
+Software Tester / QA Engineer,"selenium,test automation,python,java,api testing,jira",Software
+Python Developer,"python,django,flask,rest api,sql,git,oop",Software

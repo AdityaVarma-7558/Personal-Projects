@@ -1,0 +1,111 @@
+message_id,action,message_type,reason,confidence,evidence_message_ids
+msg_023,notify,business_update,The message is a transactional account update from a verified business entity requiring user review.,0.9,message_0243
+msg_091,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0238
+msg_090,digest,personal,"The message is a casual inquiry from an individual regarding a package mix-up, which is a non-urgent and interpersonal communication.",0.9,none
+msg_048,notify,urgent,"The message contains a time-sensitive request for payment to avoid access card blockage, indicating a critical deadline.",0.9,message_0151
+msg_040,mute,greeting,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0136
+msg_075,notify,business_update,The message is a ride update from a verified business entity requiring user awareness of changed pickup or route status.,0.9,message_0206;message_0205
+msg_005,digest,promotion,The message matches the user's known interests but is still low priority.,0.84,message_0065;message_0066
+msg_104,notify,personal,"The message is a casual, non-urgent social coordination between individuals regarding picking up a jacket.",0.9,message_0224;message_0383
+msg_069,mute,greeting,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0177;message_0193
+msg_107,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0213;message_0235
+msg_070,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0213;message_0195
+msg_003,digest,business_update,The message is a transactional update about an order from a verified business entity.,0.9,message_0400;message_0031
+msg_099,notify,urgent,The message is from a work context and contains a direct deadline or meeting dependency.,0.85,message_0227
+msg_008,digest,promotion,The message is a commercial request for a product review from a verified business entity.,0.9,message_0296
+msg_092,digest,business_update,"The message is a monthly card statement update from a verified business entity, which is non-urgent and meant for later review.",0.9,none
+msg_060,notify,urgent,The message is from a work context and contains a direct deadline or meeting dependency.,0.85,message_0284;message_0176
+msg_004,digest,business_update,"The message is a health-related update from a verified business entity, requiring review but not immediate action.",0.9,message_0245;message_0005
+msg_030,mute,promotion,"Similar historical messages were ignored, dismissed, or muted by this user.",0.85,message_0115
+msg_045,notify,personal,The sender is at the gate requesting immediate access or confirmation for delivery.,0.87,message_0146;message_0145
+msg_052,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,message_0208;message_0207
+msg_009,digest,personal,The message is a casual conversation about watching cricket highlights and does not require immediate attention or action.,0.9,message_0074
+msg_071,digest,personal,The message is a casual conversation about meeting up and lacks urgency or time-sensitive information.,0.9,message_0197
+msg_016,mute,scam,The message uses fake support language and account-blocking pressure to push the user into action.,0.87,message_0024
+msg_065,digest,promotion,The message contains a commercial marketing offer with a limited shopping benefit and an option to unsubscribe.,0.9,message_0261
+msg_038,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0131;message_0132
+msg_086,mute,spam,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,none
+msg_014,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0258;message_0018
+msg_094,digest,promotion,"The message contains a commercial offer with a limited-time discount, which is typical of marketing promotions.",0.9,none
+msg_029,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0113;message_0095
+msg_105,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0373;message_0233
+msg_002,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0003;message_0059
+msg_010,digest,promotion,"The message is a feedback request from a verified business entity with a link, indicating a promotional intent.",0.9,message_0011;message_0242
+msg_078,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0211
+msg_013,mute,promotion,"Similar historical messages were ignored, dismissed, or muted by this user.",0.85,message_0081
+msg_018,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0026
+msg_044,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0143
+msg_032,digest,personal,"The message is a casual request for information from a group member, indicating a non-urgent social coordination attempt.",0.9,message_0119
+msg_106,notify,event,"The message contains a schedule update for a dance practice, requiring the recipient's awareness and potential action.",0.9,message_0376;message_0234
+msg_006,notify,event,The message contains a time-sensitive notice about maintenance closure and provides instructions for users,0.9,message_0097;message_0067
+msg_109,notify,urgent,The message is from a trusted admin and requires immediate action to clear an access-card penalty,0.9,message_0151
+msg_108,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,message_0094
+msg_019,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,message_0094
+msg_088,digest,personal,The message is a casual chat about the sender's daily activity and does not require immediate attention.,0.9,message_0224
+msg_056,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0168;message_0167
+msg_027,digest,promotion,The message contains a commercial travel package offer with a clear call to action to view the itinerary.,0.9,message_0272;message_0033
+msg_050,notify,business_update,"The message contains a health-related update and requests the customer to review appointment details, indicating a transactional account update from a business entity.",0.9,message_0279
+msg_083,notify,urgent,A close contact sent a short urgent request that should interrupt the user.,0.87,message_0219
+msg_063,notify,scam,"The message contains a suspicious request for payment and asks for a screenshot, which is a common phishing tactic.",0.9,message_0181;message_0182
+msg_033,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0121;message_0122
+msg_061,mute,greeting,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0177;message_0193
+msg_020,mute,scam,"The message contains a suspicious link and requests the user to complete a pending account check, which is a common phishing tactic.",0.9,message_0096
+msg_017,notify,urgent,"The message demands immediate action to avoid service stoppage, indicating a time-sensitive request.",0.9,message_0089;message_0090
+msg_058,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0039;message_0040
+msg_026,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,message_0032
+msg_047,notify,event,The message is an official notice about lift maintenance and provides alternative arrangements.,0.9,message_0149
+msg_046,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0148
+msg_042,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0140
+msg_079,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0023;message_0045
+msg_098,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0226;message_0359
+msg_037,notify,urgent,The message requires immediate action to bring a bucket before the driver leaves in 10 minutes,0.9,message_0001
+msg_007,digest,event,"The message is an update about a society potluck and contains information about registrations and dish preferences, which is a non-urgent event announcement.",0.9,message_0070;message_0069
+msg_085,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,none
+msg_001,notify,urgent,The message requires immediate action to fill drinking water before the tanker leaves.,0.9,message_0057;message_0240
+msg_021,notify,urgent,The message contains a time-sensitive payment reminder with a specific deadline.,0.9,message_0098;message_0068
+msg_028,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0034
+msg_012,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0079;message_0247
+msg_064,notify,urgent,The message contains time-sensitive information about a refund and a maintenance notice that requires the user's attention before midnight.,0.9,message_0201;message_0087
+msg_103,digest,personal,"The message is a casual conversation about collecting a denim jacket, which is a non-urgent social coordination between individuals.",0.9,message_0065;message_0382
+msg_031,notify,urgent,The message is from a work context and contains a direct deadline or meeting dependency.,0.85,message_0117;message_0249
+msg_057,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0059;message_0169
+msg_087,mute,spam,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0204;message_0223
+msg_067,notify,urgent,The message contains a time-sensitive payment reminder with a deadline and potential late fee.,0.9,message_0098;message_0068
+msg_039,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0051;message_0403
+msg_082,digest,greeting,The message is a routine social greeting with no urgent or actionable content.,0.9,message_0218
+msg_066,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0188
+msg_049,notify,business_update,The message is a transactional update about a return pickup from a verified business entity.,0.9,message_0154;message_0291
+msg_015,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0023;message_0045
+msg_051,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0257
+msg_097,digest,personal,The message is a casual update from a known sender about their daily activities and does not require immediate attention.,0.9,message_0359;message_0167
+msg_089,notify,personal,"The message is from someone the user knows and is about a personal item left behind, requiring the user's attention.",0.9,none
+msg_053,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0161;message_0411
+msg_059,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0053;message_0174
+msg_024,mute,promotion,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,message_0257
+msg_072,mute,scam,The message asks for urgent OTP or account verification through a suspicious flow.,0.87,message_0199;message_0085
+msg_036,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,message_0283
+msg_076,mute,scam,Domain mismatch detected between sender and official business domain.,0.89,message_0208;message_0207
+msg_055,notify,personal,The sender directly asks this user for a response or action.,0.87,message_0166
+msg_102,notify,business_update,"The message contains a specific approval and instructions for the recipient to stay online, indicating a work-related update requiring attention.",0.9,message_0371;message_0230
+msg_080,notify,urgent,The message requires immediate action to move the car within 10 minutes to avoid security intervention.,0.9,message_0216;message_0130
+msg_093,notify,business_update,The message is a delivery update from a verified business entity requiring the customer's awareness and potential action.,0.9,none
+msg_034,mute,greeting,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0013
+msg_035,digest,promotion,The message is a commercial marketing offer from a verified business entity promoting their product,0.9,message_0281
+msg_101,digest,personal,The message is a casual check-in from a known sender regarding a personal matter.,0.9,message_0370;message_0229
+msg_041,digest,promotion,"The message contains a survey link and an appreciation for the user's time, indicating a commercial marketing offer.",0.9,message_0137
+msg_011,mute,greeting,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0123;message_0171
+msg_110,mute,scam,The message uses fake support language and account-blocking pressure to push the user into action.,0.87,message_0238
+msg_095,mute,spam,The user has previously reported messages from this sender or conversation context.,0.88,message_0201;message_0087
+msg_074,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0203;message_0204
+msg_073,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0201;message_0087
+msg_054,mute,scam,"The message contains a suspicious link and creates a sense of urgency to pay a processing fee, which are common traits of phishing attempts.",0.9,message_0163;message_0164
+msg_068,digest,personal,"The message is a casual conversation about discussing plans after a match, indicating a non-urgent social coordination.",0.9,message_0191
+msg_100,notify,urgent,The message is from a work context and contains a direct deadline or meeting dependency.,0.85,message_0362;message_0228
+msg_062,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0043
+msg_096,notify,personal,The message is a personal notification about a found passport that requires the recipient's attention.,0.9,none
+msg_043,mute,forward,The sender has a pattern of repeated forwards or greetings that the user usually ignores.,0.85,message_0097;message_0067
+msg_077,notify,event,The message contains a school circular with important updates and requirements for an upcoming field trip.,0.9,message_0051;message_0403
+msg_081,notify,urgent,A close contact sent a short urgent request that should interrupt the user.,0.87,message_0217
+msg_025,digest,business_update,The message is a transactional update about an order from a verified business entity.,0.9,message_0239;message_0004
+msg_084,mute,spam,The user has opted out of or repeatedly dismissed similar marketing messages.,0.81,none
+msg_022,notify,business_update,The message contains a payment due reminder with a specific deadline and a request for confirmation.,0.9,message_0099

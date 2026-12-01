@@ -1,0 +1,16 @@
+question,expected_source,expected_answer_type,notes
+What is RAG?,sample.txt,answerable,Definition should mention retrieval + LLM
+Why is chunk overlap useful?,sample.txt,answerable,Should mention sentences near chunk borders
+What are the six steps of the RAG pipeline?,sample.txt,answerable,Should list all six steps
+What does FAISS do?,sample.txt,answerable,Should mention vector similarity search
+Can RAG guarantee correct answers?,sample.txt,answerable,Should say no + mention limitations
+What are common limitations of RAG?,sample.txt,answerable,Should list extraction/retrieval issues
+What is an embedding?,sample.txt,answerable,Numerical representation of meaning
+Who is the CEO of the company?,not available,refusal,Should trigger fallback message
+What is the leave policy?,not available,refusal,Should trigger fallback message unless uploaded
+Does a RAG system train the LLM?,sample.txt,answerable,Should say no
+What happens when the answer is not in the documents?,sample.txt,answerable,Should describe fallback behavior
+Summarize the uploaded document in two sentences.,sample.txt,answerable,Should stay grounded in context
+Does the chatbot cite sources?,not available,refusal,App behavior question not in docs
+What model is used for embeddings?,not available,refusal,Not stated inside document content
+List the RAG steps in order.,sample.txt,answerable,Should match numbered list order

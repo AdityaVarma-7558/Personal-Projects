@@ -1,0 +1,55 @@
+skill,category,aliases
+python,Programming,py
+java,Programming,
+javascript,Programming,js
+typescript,Programming,ts
+c++,Programming,cpp
+c#,Programming,csharp|c sharp
+sql,Databases,
+postgresql,Databases,postgres
+mysql,Databases,
+mongodb,Databases,mongo
+sqlite,Databases,
+machine learning,AI/ML,ml
+deep learning,AI/ML,dl
+nlp,AI/ML,natural language processing
+llm,AI/ML,large language model
+rag,AI/ML,retrieval augmented generation
+computer vision,AI/ML,cv
+scikit-learn,AI/ML,sklearn
+pytorch,AI/ML,torch
+tensorflow,AI/ML,tf
+transformers,AI/ML,hugging face|huggingface
+spacy,AI/ML,
+opencv,AI/ML,
+cnn,AI/ML,convolutional neural network
+yolo,AI/ML,
+pandas,Data,
+numpy,Data,
+power bi,Data,powerbi
+tableau,Data,
+excel,Data,
+statistics,Data,
+data visualization,Data,
+django,Web,
+flask,Web,
+fastapi,Web,
+react,Web,react.js|reactjs
+node.js,Web,node|nodejs
+html,Web,
+css,Web,
+rest api,Web,restful api|api
+docker,DevOps,
+kubernetes,DevOps,k8s
+aws,Cloud,amazon web services
+azure,Cloud,
+gcp,Cloud,google cloud
+git,Tools,
+github,Tools,
+jenkins,DevOps,
+terraform,DevOps,
+linux,Tools,
+ci/cd,DevOps,cicd|continuous integration
+selenium,Testing,
+jira,Tools,
+oop,Programming,object oriented programming

@@ -1,0 +1,17 @@
+Artificial Intelligence Batch — RAG Sample Notes
+
+Retrieval-Augmented Generation, commonly called RAG, combines information retrieval with a large language model.
+
+A normal language model may not know private documents or recently updated information. A RAG application first searches a supplied knowledge base and then gives the retrieved information to the language model.
+
+The RAG pipeline has six steps:
+1. Load documents.
+2. Split text into chunks.
+3. Convert chunks into embedding vectors.
+4. Store vectors in a vector index.
+5. Retrieve chunks related to the user's question.
+6. Send the question and retrieved context to the language model.
+
+Chunk overlap is useful because an important sentence may appear near the border between two chunks. Embeddings are numerical representations of meaning. FAISS performs efficient vector similarity search.
+
+RAG can reduce unsupported answers, but it cannot guarantee that every answer will be correct. Common limitations include poor PDF extraction, weak retrieval, missing source information, and unclear questions.

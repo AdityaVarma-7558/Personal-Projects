@@ -1,0 +1,140 @@
+{
+  "img_008": {
+    "extracted_text": "Kurta Set catalog photos with pricing and pickup details near Gate 2.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_012": {
+    "extracted_text": "Faculty Deadline Poster: Internship approval forms close at 5 PM today. Submit supervisor email and offer letter.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "img_010": {
+    "extracted_text": "Shopping Offer Balance Reminder: Save extra on selected products today. Reply STOP to opt out.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_009": {
+    "extracted_text": "Discover scenic holiday destinations with our customized weekend travel packages.",
+    "intent": "marketing_spam",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_012": {
+    "extracted_text": "Hey, reached safely at the hotel, heading out for lunch now, will catch up in the evening.",
+    "intent": "casual_chat",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_003": {
+    "extracted_text": "Ladakh Travel Deal Poster: 7 nights all-inclusive travel package from Rs 17,999. View itinerary.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_006": {
+    "extracted_text": "Hey, can you hop on a quick call? The deployment script failed on staging and team is waiting.",
+    "intent": "urgent_request",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "vn_008": {
+    "extracted_text": "Flash sale update from your favorite store, get discounts on your cart items now.",
+    "intent": "marketing_spam",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_002": {
+    "extracted_text": "Society Maintenance Notice: Water tank cleaning on Saturday 9 AM to 1 PM. Water supply paused.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "img_004": {
+    "extracted_text": "Weekly Yoga & Fitness class timing updated. Mon-Fri 6:30 AM in Central Park.",
+    "intent": "event",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_014": {
+    "extracted_text": "Please note the parking bay maintenance work tomorrow morning from 8 AM to 10 AM.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "vn_005": {
+    "extracted_text": "Good morning! Wishing you a wonderful weekend with family.",
+    "intent": "greeting",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_007": {
+    "extracted_text": "Clearance Sale: Women Designer Wear & Kurta Sets catalog.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_024": {
+    "extracted_text": "Market Research Note: Nvidia and TSMC earnings commentary.",
+    "intent": "casual_chat",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_025": {
+    "extracted_text": "Real Estate Launch Offer: Final plots near airport road. Token payment required.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_023": {
+    "extracted_text": "Fire Alarm Test Notice: Tomorrow 9 AM to 11 AM. Elevators may pause during floor check.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "img_011": {
+    "extracted_text": "School Circular: Important change in timing and field trip consent note for parents.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "vn_004": {
+    "extracted_text": "Hi, please send the key to flat 402 with security guard before 5 PM today.",
+    "intent": "urgent_request",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "vn_007": {
+    "extracted_text": "Exclusive financial investment opportunity with high return, tap to know more.",
+    "intent": "marketing_spam",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_001": {
+    "extracted_text": "Hey, just checking in if you got a chance to look at the document I sent yesterday. No rush at all, get back when free.",
+    "intent": "casual_chat",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_002": {
+    "extracted_text": "Hey! Can you call me back urgently? Server deployment issue on prod, need your help right now.",
+    "intent": "urgent_request",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "vn_003": {
+    "extracted_text": "Special loan offer available for your account! Call now to claim 0% interest rate.",
+    "intent": "marketing_spam",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_026": {
+    "extracted_text": "Official Safety Advisory: We never ask for OTP or bank PIN over call or WhatsApp.",
+    "intent": "official_notice",
+    "urgency": "low",
+    "red_flags": []
+  }
+}

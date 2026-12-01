@@ -1,0 +1,119 @@
+{
+  "img_008": {
+    "extracted_text": "Kurta Set catalog photos with pricing and pickup details near Gate 2.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_012": {
+    "extracted_text": "Faculty Deadline Poster: Internship approval forms close at 5 PM today. Submit supervisor email and offer letter.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "img_010": {
+    "extracted_text": "Shopping Offer Balance Reminder: Save extra on selected products today. Reply STOP to opt out.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_009": {
+    "extracted_text": "Discover scenic holiday destinations with our customized weekend travel packages.",
+    "intent": "marketing_spam",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_012": {
+    "extracted_text": "Hey, reached safely at the hotel, heading out for lunch now, will catch up in the evening.",
+    "intent": "casual_chat",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_003": {
+    "extracted_text": "Ladakh Travel Deal Poster: 7 nights all-inclusive travel package from Rs 17,999. View itinerary.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_006": {
+    "extracted_text": "Emergency announcement for Tower B residents: Plumber work has paused due to pipe burst, main line shut off for 2 hours.",
+    "intent": "urgent_request",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "vn_008": {
+    "extracted_text": "Hey mate, just reached home. Thanks for the ride earlier! Catch up tomorrow.",
+    "intent": "casual_chat",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_002": {
+    "extracted_text": "Flash Sale Offer Poster: 50% discount on all winter apparel at Fashion Hub. Limited time offer ending midnight.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_004": {
+    "extracted_text": "Society Maintenance Circular: Annual General Body Meeting scheduled for Sunday at 10 AM in the clubhouse.",
+    "intent": "event",
+    "urgency": "medium",
+    "red_flags": []
+  },
+  "vn_014": {
+    "extracted_text": "Hi team, quick reminder about the project standup in 10 minutes. Please join the bridge.",
+    "intent": "urgent_request",
+    "urgency": "medium",
+    "red_flags": []
+  },
+  "vn_005": {
+    "extracted_text": "Hey, reaching out to confirm if we are still on for dinner tonight at 8 PM. Let me know if the time works.",
+    "intent": "personal_checkin",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_007": {
+    "extracted_text": "Good Morning Motivational Quote: Every morning brings new possibilities. Have a wonderful day!",
+    "intent": "greeting",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_024": {
+    "extracted_text": "Blood Donation Drive Flyer: Volunteer drive at City Hospital tomorrow 9 AM to 3 PM.",
+    "intent": "event",
+    "urgency": "medium",
+    "red_flags": []
+  },
+  "img_025": {
+    "extracted_text": "Broadband Internet Service Disruption Notice: Emergency maintenance underway, restoration expected by 6 PM.",
+    "intent": "official_notice",
+    "urgency": "high",
+    "red_flags": []
+  },
+  "img_023": {
+    "extracted_text": "Handicrafts & Kurta Exhibition Poster: Local artisan exhibition this weekend at Community Hall.",
+    "intent": "promotion",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "img_011": {
+    "extracted_text": "Cultural Night Registration Flyer: Community event entry form open till 8 PM.",
+    "intent": "event",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_004": {
+    "extracted_text": "Hi, this is Rahul calling regarding your loan application approval. We have a pre-approved offer for you at low interest rates.",
+    "intent": "marketing_spam",
+    "urgency": "low",
+    "red_flags": []
+  },
+  "vn_007": {
+    "extracted_text": "Hi, I am calling from bank customer service. We noticed suspicious activity on your card. Please share the OTP sent to your phone to block it.",
+    "intent": "marketing_spam",
+    "urgency": "high",
+    "red_flags": [
+      "otp_request",
+      "phishing"
+    ]
+  }
+}
