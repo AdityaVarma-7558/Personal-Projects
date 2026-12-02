@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+basketball_practice_log.txt
+.vscode/
+build/
+.DS_Store
